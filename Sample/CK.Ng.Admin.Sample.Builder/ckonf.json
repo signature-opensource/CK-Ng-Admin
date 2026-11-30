@@ -8,7 +8,8 @@
     "SqlServer": { "DefaultDatabaseConnectionString": "Server=.;Database=AdminSampleDB_LOCAL;Integrated Security=True;TrustServerCertificate=true" }
   },
   "App": {
-    "Aspects": { "Globalization": { "ActiveCultures": "fr" } },
+    // The "Globalization" singleton: the back-end translations of the packages are merged for these cultures.
+    "Singletons": { "Globalization": { "ActiveCultures": "fr" } },
     "AllowedHosts": "*",
     "Authentication": {
         "Oidc.SignatureAD": {
