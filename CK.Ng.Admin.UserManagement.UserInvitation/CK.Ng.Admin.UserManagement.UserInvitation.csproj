@@ -7,8 +7,8 @@
     </PropertyGroup>
 
     <ItemGroup>
-        <PackageReference Include="CK.IO.UserManagement.UserInvitation" Version="3.0.0-0.uc.4.ci.180" />
-        <PackageReference Include="CK.Ng.UserProfile.UserPassword.Lost" Version="3.0.0-0.uc.4.ci.245" />
+        <PackageReference Include="CK.IO.UserManagement.UserInvitation" Version="3.0.0-0.uc.4.ci.182" />
+        <PackageReference Include="CK.Ng.UserProfile.UserPassword.Lost" Version="3.0.0-0.uc.4.ci.247" />
     </ItemGroup>
 
     <ItemGroup>
