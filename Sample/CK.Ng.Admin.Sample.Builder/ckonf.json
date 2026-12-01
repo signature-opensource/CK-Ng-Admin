@@ -2,14 +2,12 @@
   // The configuration of the builder: its App "CK.Ng.Admin.Sample" (named after the builder) is the CK.Ng.Admin.Sample.App project (its code) and the CK.Ng.Admin.Sample.Host project,
   // whose appsettings.json is generated from the "App" section below (without its compile time keys; the keys of its
   // party go in the "CK-AppIdentity" section).
-  // The configurable real objects of the AppContext: its database ("SqlServer", set up by the build); its section is
-  // projected at the same path in the host's appsettings.json ("RealObjects:SqlServer").
-  "RealObjects": {
-    "SqlServer": { "DefaultDatabaseConnectionString": "Server=.;Database=AdminSampleDB_LOCAL;Integrated Security=True;TrustServerCertificate=true" }
-  },
+  // The configurable real objects of the AppContext are its root keys, by their name: its database ("SqlServer", set up by the build); its section is
+  // projected at the same root key in the host's appsettings.json ("SqlServer").
+  "SqlServer": { "DefaultDatabaseConnectionString": "Server=.;Database=AdminSampleDB_LOCAL;Integrated Security=True;TrustServerCertificate=true" },
   "App": {
-    // The "Globalization" singleton: the back-end translations of the packages are merged for these cultures.
-    "Singletons": { "Globalization": { "ActiveCultures": "fr" } },
+    // The "Globalization" configurable singleton, a root key of the App: the back-end translations of the packages are merged for these cultures.
+    "Globalization": { "ActiveCultures": "fr" },
     "AllowedHosts": "*",
     "Authentication": {
         "Oidc.SignatureAD": {
