@@ -25,7 +25,6 @@ The types of the packages of the App project (discovered from its folder).
 | CK.AppIdentity.KeyManagement | KeyManagement |
 | CK.AppIdentity.PartyClient | PartyClient |
 | CK.AppIdentity.TransportLayer | Transport |
-| CK.Globalization.StObj | Globalization |
 | CK.Mailer | MailSender |
 | CK.Mailer.MailKit | MailKit |
 | CK.SqlServer.Setup.Model | SqlServer |
@@ -47,14 +46,6 @@ Package: `CK.SqlServer.Setup.Model`
 | Databases | *(contains secrets)* *(default)* |
 | GlobalResolution | `false` *(default)* |
 | IgnoreMissingDependencyIsError | `false` *(default)* |
-
-### App aspect `Globalization`
-
-Package: `CK.Globalization.StObj`
-
-| Key | Value |
-|---|---|
-| ActiveCultures | `fr` |
 
 ## The party '$Server'
 
