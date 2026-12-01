@@ -148,7 +148,10 @@ public class UserManagementNgTests
         await using var server = await map.CreateRunningAuthCenterApplicationAsync( c =>
         {
             c["FullName"] = "UMTest/$Server";
-            c["Local:AuthCenter"] = "true";
+            // The options of the AuthCenter are opt-in.
+            c["Local:AuthCenter:Password"] = "true";
+            c["Local:AuthCenter:Weak"] = "true";
+            c["Local:AuthCenter:UserInvitation"] = "true";
         } );
         await using var runner = TestHelper.CreateTypeScriptRunner( targetProjectPath, server.ServerAddress );
         await TestHelper.SuspendAsync( resume => resume );
