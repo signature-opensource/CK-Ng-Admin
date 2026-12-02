@@ -10,7 +10,7 @@
     <PackageReference Include="CK.AppIdentity.Engine" Version="3.0.0-0.linux" />
     <PackageReference Include="CK.AppBuilder" Version="36.0.0-0.linux" />
     <PackageReference Include="CK.AppIdentity.Hosting" Version="3.0.0-0.linux" />
-    <PackageReference Include="CK.Cris.AspNet.Engine" Version="3.0.0-0.linux" />
+    <PackageReference Include="CK.Cris.AspNet.Engine" Version="3.0.0" />
     <PackageReference Include="CK.Globalization.Engine" Version="3.0.0-0.linux" />
     <PackageReference Include="CK.Setupable.Engine" Version="36.0.0-0.linux" />
     <PackageReference Include="CK.SqlServer.Setup.Engine" Version="36.0.0-0.linux" />

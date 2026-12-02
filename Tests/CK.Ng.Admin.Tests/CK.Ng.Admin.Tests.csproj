@@ -18,9 +18,9 @@
         <PackageReference Include="CK.UserProfile" Version="3.0.0-0.linux" />
         <PackageReference Include="CK.Testing.AppIdentity.AuthCenter" Version="3.0.0-0.linux" />
         <PackageReference Include="CK.Testing.Nunit" Version="18.0.0-0.linux" />
-        <PackageReference Include="CK.Cris.AspNet.Engine" Version="3.0.0-0.linux" />
+        <PackageReference Include="CK.Cris.AspNet.Engine" Version="3.0.0" />
         <PackageReference Include="CK.Testing.SqlServerEngine" Version="36.0.0-0.linux" />
-        <PackageReference Include="CK.Testing.TypeScriptEngine" Version="3.0.0-0.linux" />
+        <PackageReference Include="CK.Testing.TypeScriptEngine" Version="3.0.0" />
         <PackageReference Include="CK.Globalization.Engine" Version="3.0.0-0.linux" />
         <PackageReference Include="CK.TS.Angular.Engine" Version="3.0.1-0.linux" />
         <PackageReference Include="Microsoft.NET.Test.Sdk" Version="18.11.0" />
