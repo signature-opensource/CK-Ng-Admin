@@ -17,10 +17,10 @@ The types of the packages of the App project (discovered from its folder).
 | Package | Configurable types |
 |---|---|
 | CK.AppIdentity | DevRunningStatus |
+| CK.AppIdentity.Abstractions | AppIdentity |
 | CK.AppIdentity.AuthCenter.Local | AuthCenter |
 | CK.AppIdentity.AuthCenter.Password | Password |
 | CK.AppIdentity.AuthCenter.Remote | AuthCenterRemote |
-| CK.AppIdentity.Configuration | AppIdentity |
 | CK.AppIdentity.Cris | CrisChannel |
 | CK.AppIdentity.HttpEndpoint | ForwardedHeaders, HttpEndpoint |
 | CK.AppIdentity.KeyManagement | KeyManagement |
@@ -55,7 +55,7 @@ Package: `CK.SqlServer.Setup.Model`, type: `CK.Setup.SqlServerConfiguration`
 
 ### Singleton `AppIdentity`
 
-Package: `CK.AppIdentity.Configuration`, type: `CK.AppIdentity.AppIdentityConfiguration`
+Package: `CK.AppIdentity.Abstractions`, type: `CK.AppIdentity.AppIdentityConfiguration`
 
 | Key | Value |
 |---|---|
