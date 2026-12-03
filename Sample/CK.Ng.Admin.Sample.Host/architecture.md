@@ -20,7 +20,6 @@ The types of the packages of the App project (discovered from its folder).
 | CK.AppIdentity.Abstractions | AppIdentity |
 | CK.AppIdentity.AuthCenter.Local | AuthCenter |
 | CK.AppIdentity.AuthCenter.Password | Password |
-| CK.AppIdentity.AuthCenter.Remote | AuthCenterRemote |
 | CK.AppIdentity.Cris | CrisChannel |
 | CK.AppIdentity.HttpEndpoint | ForwardedHeaders, HttpEndpoint |
 | CK.AppIdentity.KeyManagement | KeyManagement |
