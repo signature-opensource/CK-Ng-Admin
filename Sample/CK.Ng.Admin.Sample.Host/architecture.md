@@ -63,7 +63,7 @@ Package: `CK.AppIdentity.Configuration`, type: `CK.AppIdentity.AppIdentityConfig
 | DomainName | *(none)* *(default)* |
 | PartyName | *(none)* *(default)* |
 | EnvironmentName | *(none)* *(default)* |
-| Local | `{"PublicUrl":null,"DefaultAssembly":null,"Assemblies":null,"Features":["HttpEndpoint","AuthCenter","MailSender","PartyClient"]}` |
+| Local | `{"PublicUrl":null,"Features":["HttpEndpoint","AuthCenter","MailSender","PartyClient"]}` |
 | Remotes | `{}` *(default)* |
 | Tenants | `{}` *(default)* |
 | StoreRootPath | *(none)* *(default)* |
