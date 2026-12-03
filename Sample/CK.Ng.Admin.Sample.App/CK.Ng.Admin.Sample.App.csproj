@@ -8,7 +8,7 @@
     <IsPackable>False</IsPackable>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="CK.AppIdentity.Hosting" Version="3.0.0-0.uc.4.ci.255" />
+    <PackageReference Include="CK.AppIdentity" Version="3.0.0-0.uc.4.ci.255" />
     <PackageReference Include="CK.Cris.AspNet" Version="3.0.0-0.uc.4.ci.250" />
     <!-- The host is a party whose web server is its "HttpEndpoint" feature (see appsettings.json of the host). -->
     <PackageReference Include="CK.AppIdentity.HttpEndpoint" Version="25.0.0-0.uc.4.ci.131" />
