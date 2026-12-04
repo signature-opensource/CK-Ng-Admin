@@ -18,9 +18,9 @@
         <PackageReference Include="CK.UserProfile" Version="3.0.0-0.cris-auth.1.ci.115" />
         <PackageReference Include="CK.Testing.AppIdentity.AuthCenter" Version="3.0.0-0.cris-auth.1.ci.243" />
         <PackageReference Include="CK.Testing.Nunit" Version="18.0.0-0.cris-auth.0.ci.8" />
-        <PackageReference Include="CK.Cris.AspNet.Engine" Version="3.0.0-0.cris-auth.1.ci.131" />
+        <PackageReference Include="CK.Cris.AspNet.Engine" Version="3.0.0" />
         <PackageReference Include="CK.Testing.SqlServerEngine" Version="36.0.0-0.cris-auth.1.ci.66" />
-        <PackageReference Include="CK.Testing.TypeScriptEngine" Version="3.0.0-0.cris-auth.1.ci.112" />
+        <PackageReference Include="CK.Testing.TypeScriptEngine" Version="3.0.0" />
         <PackageReference Include="CK.Globalization.Engine" Version="3.0.0-0.cris-auth.1.ci.32" />
         <PackageReference Include="CK.TS.Angular.Engine" Version="3.0.1-0.cris-auth.0.ci.44" />
         <PackageReference Include="Microsoft.NET.Test.Sdk" Version="18.11.0" />
