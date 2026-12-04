@@ -7,9 +7,9 @@
     </PropertyGroup>
 
     <ItemGroup>
-        <PackageReference Include="CK.IO.AppIdentity.Enlistment" Version="4.0.0-0.uc.5" />
-        <PackageReference Include="CK.AppIdentity.PartyClient" Version="4.0.0-0.uc.5" />
-        <PackageReference Include="CK.Ng.Cris.AspNet.Authentication" Version="4.0.0-0.uc" />
+        <PackageReference Include="CK.IO.AppIdentity.Enlistment" Version="4.0.0-0.ucc.0.ci.155" />
+        <PackageReference Include="CK.AppIdentity.PartyClient" Version="4.0.0-0.ucc.0.ci.16" />
+        <PackageReference Include="CK.Ng.Cris.AspNet.Authentication" Version="4.0.0-0.ucc.0.ci.6" />
     </ItemGroup>
 
 </Project>
