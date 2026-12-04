@@ -10,17 +10,17 @@
         <PackageReference Include="CK.DB.User.UserPassword" Version="31.0.0-0.uc.5" />
         <PackageReference Include="CK.DB.Workspace" Version="18.0.0-0.uc.5" />
         <PackageReference Include="CK.DB.Acl" Version="31.0.0-0.uc.5" />
-        <PackageReference Include="CK.Ng.Cris.AspNet.Authentication.Basic" Version="3.0.1-0.uc" />
+        <PackageReference Include="CK.Ng.Cris.AspNet.Authentication.Basic" Version="4.0.0-0.uc" />
         <PackageReference Include="CK.DB.Tests.NUnit" Version="37.0.0-0.uc.5" />
         <PackageReference Include="CK.SqlServer.Dapper" Version="18.0.0-0.uc.5" />
         <PackageReference Include="CK.SqlServer.Transaction" Version="15.0.0-0.uc.5" />
         <PackageReference Include="CK.Testing.Engine.AppIdentity.AuthCenter" Version="4.0.0-0.uc.5" />
         <PackageReference Include="CK.Testing.Nunit" Version="18.0.0-0.uc.2" />
-        <PackageReference Include="CK.Cris.AspNet.Engine" Version="3.0.1-0.uc" />
+        <PackageReference Include="CK.Cris.AspNet.Engine" Version="4.0.0-0.uc" />
         <PackageReference Include="CK.Testing.Engine.SqlServer" Version="37.0.0-0.uc.5" />
         <PackageReference Include="CK.Testing.Engine.TypeScript" Version="4.0.0-0.uc.5" />
         <PackageReference Include="CK.Globalization.Engine" Version="4.0.0-0.uc.5" />
-        <PackageReference Include="CK.TS.Angular.Engine" Version="3.0.2-0.uc" />
+        <PackageReference Include="CK.TS.Angular.Engine" Version="4.0.0-0.uc" />
         <!-- Engine-side assembly for the user-invitation Fluid mail templates. -->
         <PackageReference Include="CK.Template.Fluid.Engine" Version="3.0.0-0.uc.5" />
         <!-- CK.UserManagement pulls CK.Mailer -> CK.AppIdentity; the host must provide its configuration. -->
