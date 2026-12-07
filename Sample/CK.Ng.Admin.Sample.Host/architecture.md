@@ -45,7 +45,7 @@ Package: `CK.SqlServer.Setup.Model`, type: `CK.Setup.SqlServerConfiguration`
 
 | Key | Value |
 |---|---|
-| DefaultDatabaseConnectionString | `$SECRET:SqlServer:DefaultDatabaseConnectionString` |
+| DefaultDatabaseConnectionString | `$SECRET:SqlServer:DefaultDatabaseConnectionString` (with a development default) |
 | Databases | *(contains secrets)* *(default)* |
 | GlobalResolution | `false` *(default)* |
 | IgnoreMissingDependencyIsError | `false` *(default)* |
