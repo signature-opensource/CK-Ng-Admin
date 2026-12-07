@@ -7,8 +7,8 @@
     </PropertyGroup>
 
     <ItemGroup>
-        <PackageReference Include="CK.IO.AppIdentity.Tenants" Version="4.0.0-0.uc-linux.0.ci.156" />
-        <PackageReference Include="CK.Ng.Cris.AspNet.Authentication" Version="4.0.0-0.uc-linux.0.ci.10" />
+        <PackageReference Include="CK.IO.AppIdentity.Tenants" Version="4.0.0-0.uc-linux.0.ci.164" />
+        <PackageReference Include="CK.Ng.Cris.AspNet.Authentication" Version="4.0.0-0.uc-linux.0.ci.15" />
     </ItemGroup>
 
 </Project>
