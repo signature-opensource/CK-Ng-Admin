@@ -7,9 +7,9 @@
     </PropertyGroup>
 
     <ItemGroup>
-        <PackageReference Include="CK.IO.UserManagement" Version="4.0.0-0.uc.4" />
-        <PackageReference Include="CK.Ng.UserProfile.UserPassword.Reset" Version="4.0.0-0.uc.4" />
-        <PackageReference Include="CK.Ng.Zorro.BackOffice" Version="4.0.0-0.uc.4" />
+        <PackageReference Include="CK.IO.UserManagement" Version="4.0.0--ci.22" />
+        <PackageReference Include="CK.Ng.UserProfile.UserPassword.Reset" Version="4.0.0--ci.23" />
+        <PackageReference Include="CK.Ng.Zorro.BackOffice" Version="4.0.0--ci.29" />
     </ItemGroup>
 
     <ItemGroup>
