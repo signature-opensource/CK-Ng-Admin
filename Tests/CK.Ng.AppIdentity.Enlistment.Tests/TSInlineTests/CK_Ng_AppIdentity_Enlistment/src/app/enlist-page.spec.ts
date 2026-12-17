@@ -100,9 +100,11 @@ describe( 'EnlistPage', () => {
         expect( query( fixture, '.ck-enlist-outcome' ).length ).toBe( 1 );
     } );
 
-    // The list is read once the operator is at the Critical level (an effect of the page).
+    // The list is read once the operator is at the Critical level (an effect of the page). The pending approvals are set
+    // first, then the instances and the tickets are read: the read is over when the page is no more loading.
     async function waitForListAsync( fixture: ComponentFixture<EnlistPage> ): Promise<void> {
-        for( let i = 0; i < 50 && fixture.componentInstance.pending() === undefined; ++i ) {
+        const page = fixture.componentInstance;
+        for( let i = 0; i < 50 && ( page.pending() === undefined || page.loading() ); ++i ) {
             fixture.detectChanges();
             await fixture.whenStable();
             await new Promise( r => setTimeout( r, 100 ) );
