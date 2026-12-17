@@ -26,6 +26,7 @@ The types of the Model packages that the App project references (its heads and w
 | CK.AppIdentity.PartyClient | PartyClient |
 | CK.AppIdentity.TransportLayer | Transport |
 | CK.Cris | Cris |
+| CK.Cris.AspNet | Cris |
 | CK.Cris.Executor | CrisExecutionHost |
 | CK.Globalization.Abstractions | Globalization |
 | CK.Mail.SharedLayout | MailBranding |
@@ -137,7 +138,6 @@ Build time:
 | EnableTSProjectReferences | *(none)* *(default)* |
 | DefaultCulture | `fr` |
 | ActiveCultures | `fr-CA`, `de-be`, `nl-BE`, `zh` |
-| TypeFilterName | *(none)* *(default)* |
 | Barrels | *(none)* *(default)* |
 | LibraryVersions | *(none)* *(default)* |
 | IgnoreVersionsBound | *(none)* *(default)* |
@@ -160,6 +160,16 @@ Build time:
 ### Client feature `Hosting`
 
 Package: `CK.TS.AspNet.Clients`
+
+### Client feature `Cris`
+
+Package: `CK.Cris.AspNet`
+
+Build time:
+
+| Key | Value |
+|---|---|
+| Frontier | `{"Key":"Frontier","Path":"ckonf:App:AppIdentity:Local:PartyClient:App:Cris:Frontier","Value":null,"HasChildren":true}` |
 
 ## The Cris commands
 
@@ -253,6 +263,12 @@ Package: `CK.TS.AspNet.Clients`
 ### The events
 
 *(none)*
+
+## The Cris clients
+
+| Client | Frontier | Filter | Commands |
+|---|---|---|---|
+| `App` | `{ "Types": ["*, CK.IO.Actor", "*, CK.IO.UserProfile", "*, CK.IO.Authentication", "*, CK.IO.Authentication.Basic", "*, CK.IO.User.PreferredCulture", "*, CK.IO.User.UserBanned", "*, CK.IO.User.UserPassword", "*, CK.IO.UserManagement", "*, CK.IO.UserManagement.UserInvitation", "*, CK.IO.UserProfile.UserPassword.Lost", "*, CK.IO.UserProfile.Workspace", "CK.Core.GrantLevel, CK.Core"], "ExcludedTypes": ["CK.IO.Authentication.IRemoteLoginCallbackCommand, CK.IO.Authentication"] }` | `Client:App` | `CK.Cris.AmbientValues.IAmbientValuesCollectCommand`, `CK.IO.Actor.IAddMemberToGroupCommand`, `CK.IO.Actor.ICheckUserNameAvailabilityCommand`, `CK.IO.Actor.IClearMemberGroupsCommand`, `CK.IO.Actor.ICreateGroupCommand`, `CK.IO.Actor.ICreateUserCommand`, `CK.IO.Actor.IDestroyGroupCommand`, `CK.IO.Actor.IDestroyUserCommand`, `CK.IO.Actor.IGetUserProfileQCommand`, `CK.IO.Actor.IRemoveAllMembersFromGroupCommand`, `CK.IO.Actor.IRemoveMemberFromGroupCommand`, `CK.IO.Actor.ISetUserNameCommand`, `CK.IO.Actor.ITestBatchCommand`, `CK.IO.Actor.ITestCommand`, `CK.IO.Actor.IUpdateUserCommand`, `CK.IO.Authentication.Basic.IBasicLoginCommand`, `CK.IO.Authentication.IClearImpersonationCommand`, `CK.IO.Authentication.IGetLoginSchemesQCommand`, `CK.IO.Authentication.IImpersonateCommand`, `CK.IO.Authentication.ILogoutSessionCommand`, `CK.IO.Authentication.IRefreshSessionCommand`, `CK.IO.Authentication.IRemoteLoginCallbackCommand`, `CK.IO.Authentication.IStartLoginCommand`, `CK.IO.User.PreferredCulture.ISetUserExtendedCultureCommand`, `CK.IO.User.UserBanned.IDestroyUserBannedCommand`, `CK.IO.User.UserBanned.ISetUserBannedCommand`, `CK.IO.User.UserPassword.IAddPasswordCommand`, `CK.IO.User.UserPassword.ICreateOrUpdatePasswordCommand`, `CK.IO.User.UserPassword.IRemovePasswordCommand`, `CK.IO.User.UserPassword.ISetPasswordCommand`, `CK.IO.UserManagement.ICompleteRegistrationCommand`, `CK.IO.UserManagement.ICreateInvitationCommand`, `CK.IO.UserManagement.ICreateWorkspaceUserCommand`, `CK.IO.UserManagement.IDeactivateInvitationsCommand`, `CK.IO.UserManagement.IDestroyInvitationsCommand`, `CK.IO.UserManagement.IEditWorkspaceUserCommand`, `CK.IO.UserManagement.IForceResetUserPasswordCommand`, `CK.IO.UserManagement.IGetPlatformPendingInvitationsQCommand`, `CK.IO.UserManagement.IGetPlatformUsersQCommand`, `CK.IO.UserManagement.IGetUserCreationDataQCommand`, `CK.IO.UserManagement.IGetWorkspaceInvitationDataQCommand`, `CK.IO.UserManagement.IGetWorkspacePendingInvitationsQCommand`, `CK.IO.UserManagement.IGetWorkspaceUserEditDataQCommand`, `CK.IO.UserManagement.IGetWorkspaceUsersQCommand`, `CK.IO.UserManagement.IResendInvitationsCommand`, `CK.IO.UserManagement.IValidateInvitationTokenCommand`, `CK.IO.UserProfile.UserPassword.Lost.IRecoverPasswordCommand`, `CK.IO.UserProfile.UserPassword.Lost.ISendForgotPasswordEmailCommand`, `CK.IO.UserProfile.Workspace.ISetPreferredWorkspaceIdCommand` |
 
 ## The other root keys
 
