@@ -52,7 +52,24 @@
                   }
               }
           },
-          "PartyClient": { "App": { "TypeScript": { "IntegrationMode": "Inline", "DefaultCulture": "fr", "ActiveCultures": "fr-CA, de-be, nl-BE, zh" }, "NgApp": { "RequestPath": "/", "DevServerPort": 4500 }, "Hosting": true } }
+          "PartyClient": {
+              "App": {
+                  "TypeScript": { "IntegrationMode": "Inline", "DefaultCulture": "fr", "ActiveCultures": "fr-CA, de-be, nl-BE, zh" },
+                  "NgApp": { "RequestPath": "/", "DevServerPort": 4500 },
+                  "Hosting": true,
+                  // The commands that the client sends: the ones of these assemblies, but the remote login callback (the
+                  // endpoint builds it, a client never sends it).
+                  "Cris": {
+                      "Frontier": {
+                          "Types": [ "*, CK.IO.Actor", "*, CK.IO.UserProfile", "*, CK.IO.Authentication", "*, CK.IO.Authentication.Basic",
+                                     "*, CK.IO.User.PreferredCulture", "*, CK.IO.User.UserBanned", "*, CK.IO.User.UserPassword",
+                                     "*, CK.IO.UserManagement", "*, CK.IO.UserManagement.UserInvitation",
+                                     "*, CK.IO.UserProfile.UserPassword.Lost", "*, CK.IO.UserProfile.Workspace" ],
+                          "ExcludedTypes": [ "CK.IO.Authentication.IRemoteLoginCallbackCommand, CK.IO.Authentication" ]
+                      }
+                  }
+              }
+          }
       }
     },
     "CK-Monitoring": {

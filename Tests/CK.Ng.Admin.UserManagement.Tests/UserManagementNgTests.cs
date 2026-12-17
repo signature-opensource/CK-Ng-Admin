@@ -93,7 +93,7 @@ public class UserManagementNgTests
             typeof( IGetWorkspaceInvitationDataQCommand ),
             typeof( IGetWorkspaceUserEditDataQCommand ),
             typeof( IGetWorkspacePendingInvitationsQCommand ),
-            typeof( IGetPlatformPendingInvitationsQCommand ) );
+            typeof( IGetPlatformPendingInvitationsQCommand ) ).EnsureCrisFrontier();
 
         var engineRes = await configuration.RunSuccessfullyAsync();
         var map = engineRes.LoadMap();

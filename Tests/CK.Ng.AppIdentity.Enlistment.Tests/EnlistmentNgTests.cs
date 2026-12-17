@@ -33,7 +33,7 @@ public class EnlistmentNgTests
             ] );
         configuration.FirstBinPath.Types.Add( typeof( FakeApprovalHandler ) );
         configuration.FirstBinPath.Types.Add( typeof( FakeTenantHandler ) );
-        configuration.FirstBinPath.EnsureTypeScriptConfigurationAspect( targetProjectPath );
+        configuration.FirstBinPath.EnsureTypeScriptConfigurationAspect( targetProjectPath ).EnsureCrisFrontier();
 
         var engineRes = await configuration.RunSuccessfullyAsync();
         var map = engineRes.LoadMap();

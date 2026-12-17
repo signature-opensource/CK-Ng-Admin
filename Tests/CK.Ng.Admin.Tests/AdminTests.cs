@@ -50,7 +50,7 @@ public class AdminTests
                                                                                        typeof( ISetUserNameCommand ),
                                                                                        typeof( IUpdateUserCommand ),
                                                                                        typeof( IGetUserProfileQCommand ),
-                                                                                       typeof( IO.UserProfile.Workspace.IUserProfile ) );
+                                                                                       typeof( IO.UserProfile.Workspace.IUserProfile ) ).EnsureCrisFrontier();
 
         var engineRes = (await configuration.RunSuccessfullyAsync());
 
