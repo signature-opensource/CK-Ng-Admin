@@ -58,13 +58,14 @@
                   "NgApp": { "RequestPath": "/", "DevServerPort": 4500 },
                   "Hosting": true,
                   // The commands that the client sends: the ones of these assemblies, but the remote login callback (the
-                  // endpoint builds it, a client never sends it).
+                  // endpoint builds it, a client never sends it); the GrantLevel that the TypeScript of CK.Ng.Admin uses.
                   "Cris": {
                       "Frontier": {
                           "Types": [ "*, CK.IO.Actor", "*, CK.IO.UserProfile", "*, CK.IO.Authentication", "*, CK.IO.Authentication.Basic",
                                      "*, CK.IO.User.PreferredCulture", "*, CK.IO.User.UserBanned", "*, CK.IO.User.UserPassword",
                                      "*, CK.IO.UserManagement", "*, CK.IO.UserManagement.UserInvitation",
-                                     "*, CK.IO.UserProfile.UserPassword.Lost", "*, CK.IO.UserProfile.Workspace" ],
+                                     "*, CK.IO.UserProfile.UserPassword.Lost", "*, CK.IO.UserProfile.Workspace",
+                                     "CK.Core.GrantLevel, CK.Core" ],
                           "ExcludedTypes": [ "CK.IO.Authentication.IRemoteLoginCallbackCommand, CK.IO.Authentication" ]
                       }
                   }
