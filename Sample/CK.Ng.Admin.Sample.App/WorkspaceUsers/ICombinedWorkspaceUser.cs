@@ -8,7 +8,7 @@ namespace CK.Ng.Admin.Sample.App.WorkspaceUsers;
 /// are composed, a single materialization can carry both. The Poco engine merges the whole
 /// family into the one concrete <see cref="CK.IO.UserManagement.IWorkspaceUser"/> implementation.
 /// </summary>
-public interface ICombinedWorkspaceUser : CK.IO.UserManagement.UserBanned.IWorkspaceUser,
+public partial interface ICombinedWorkspaceUser : CK.IO.UserManagement.UserBanned.IWorkspaceUser,
                                           CK.IO.UserManagement.UserInvitation.IWorkspaceUser
 {
 }

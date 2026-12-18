@@ -10,7 +10,7 @@ namespace CK.Ng.Admin.Sample.App.User;
 /// whole family into the one concrete <c>CK.IO.Actor.IUserProfile</c> implementation.
 /// </para>
 /// </summary>
-public interface IUserProfile : CK.IO.User.PreferredCulture.IUserProfile,
+public partial interface IUserProfile : CK.IO.User.PreferredCulture.IUserProfile,
                                CK.IO.UserProfile.Workspace.IUserProfile,
                                CK.IO.User.UserPassword.Reset.IUserProfile,
                                CK.IO.User.UserBanned.IUserProfile,
