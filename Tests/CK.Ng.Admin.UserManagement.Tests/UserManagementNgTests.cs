@@ -75,25 +75,24 @@ public class UserManagementNgTests
                                               typeof( WorkspaceUsers.WorkspaceUsersQueries ),
                                               typeof( WorkspaceUsers.GetWorkspaceUsersCommandHandler ) );
 
-        var tsConfig = configuration.FirstBinPath.EnsureTypeScriptConfigurationAspect( targetProjectPath,
-            typeof( IO.UserProfile.Workspace.ISetPreferredWorkspaceIdCommand ),
-            typeof( ISetUserNameCommand ),
-            typeof( IUpdateUserCommand ),
-            typeof( IGetUserProfileQCommand ),
-            typeof( IO.UserProfile.Workspace.IUserProfile ),
-            // User-management commands (also registered by UserManagementTSPackage).
-            typeof( ICreateInvitationCommand ),
-            typeof( IEditWorkspaceUserCommand ),
-            typeof( IDestroyUserBannedAdminCommand ),
-            typeof( ISetUserBannedAdminCommand ),
-            typeof( IResendInvitationsCommand ),
-            typeof( IValidateInvitationTokenCommand ),
-            typeof( ICompleteRegistrationCommand ),
-            typeof( IGetWorkspaceUsersQCommand ),
-            typeof( IGetWorkspaceInvitationDataQCommand ),
-            typeof( IGetWorkspaceUserEditDataQCommand ),
-            typeof( IGetWorkspacePendingInvitationsQCommand ),
-            typeof( IGetPlatformPendingInvitationsQCommand ) ).EnsureCrisFrontier();
+        configuration.FirstBinPath.Types.Add( typeof( IO.UserProfile.Workspace.ISetPreferredWorkspaceIdCommand ),
+                                              typeof( ISetUserNameCommand ),
+                                              typeof( IUpdateUserCommand ),
+                                              typeof( IGetUserProfileQCommand ),
+                                              typeof( IO.UserProfile.Workspace.IUserProfile ),
+                                              typeof( ICreateInvitationCommand ),
+                                              typeof( IEditWorkspaceUserCommand ),
+                                              typeof( IDestroyUserBannedAdminCommand ),
+                                              typeof( ISetUserBannedAdminCommand ),
+                                              typeof( IResendInvitationsCommand ),
+                                              typeof( IValidateInvitationTokenCommand ),
+                                              typeof( ICompleteRegistrationCommand ),
+                                              typeof( IGetWorkspaceUsersQCommand ),
+                                              typeof( IGetWorkspaceInvitationDataQCommand ),
+                                              typeof( IGetWorkspaceUserEditDataQCommand ),
+                                              typeof( IGetWorkspacePendingInvitationsQCommand ),
+                                              typeof( IGetPlatformPendingInvitationsQCommand ) );
+        var tsConfig = configuration.FirstBinPath.EnsureTypeScriptConfigurationAspect( targetProjectPath ).EnsureCrisFrontier();
 
         var engineRes = await configuration.RunSuccessfullyAsync();
         var map = engineRes.LoadMap();

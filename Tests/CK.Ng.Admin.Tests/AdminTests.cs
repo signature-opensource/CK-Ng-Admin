@@ -45,12 +45,12 @@ public class AdminTests
         configuration.FirstBinPath.Types.Add( typeof( User.UserQueries ),
                                               typeof( User.GetUserProfileCommandHandler ) );
 
-        var tsConfig = configuration.FirstBinPath.EnsureTypeScriptConfigurationAspect( targetProjectPath,
-                                                                                       typeof( IO.UserProfile.Workspace.ISetPreferredWorkspaceIdCommand ),
-                                                                                       typeof( ISetUserNameCommand ),
-                                                                                       typeof( IUpdateUserCommand ),
-                                                                                       typeof( IGetUserProfileQCommand ),
-                                                                                       typeof( IO.UserProfile.Workspace.IUserProfile ) ).EnsureCrisFrontier();
+        configuration.FirstBinPath.Types.Add( typeof( IO.UserProfile.Workspace.ISetPreferredWorkspaceIdCommand ),
+                                              typeof( ISetUserNameCommand ),
+                                              typeof( IUpdateUserCommand ),
+                                              typeof( IGetUserProfileQCommand ),
+                                              typeof( IO.UserProfile.Workspace.IUserProfile ) );
+        var tsConfig = configuration.FirstBinPath.EnsureTypeScriptConfigurationAspect( targetProjectPath ).EnsureCrisFrontier();
 
         var engineRes = (await configuration.RunSuccessfullyAsync());
 
