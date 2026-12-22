@@ -1,6 +1,7 @@
 using CK.Core;
 using CK.IO.UserManagement;
 using CK.TypeScript;
+using CK.TS.Angular;
 
 namespace CK.Ng.Admin.UserManagement.UserBanned;
 
@@ -9,7 +10,7 @@ namespace CK.Ng.Admin.UserManagement.UserBanned;
 /// banned" filter, the banned tag next to the user name and the ban / unban actions. It injects into
 /// the base <see cref="UserManagementTSPackage"/> components via <c>.t</c> transformers.
 /// </summary>
-[TypeScriptPackage]
+[NgPackage]
 [Requires<UserManagementTSPackage>]
 [RegisterTypeScriptType<ISetUserBannedAdminCommand>]
 [RegisterTypeScriptType<IDestroyUserBannedAdminCommand>]

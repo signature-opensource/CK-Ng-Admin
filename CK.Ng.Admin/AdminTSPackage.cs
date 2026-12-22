@@ -1,9 +1,10 @@
 using CK.Core;
 using CK.TypeScript;
+using CK.TS.Angular;
 
 namespace CK.Ng.Admin;
 
-[TypeScriptPackage]
+[NgPackage]
 [Requires<UserProfile.Workspace.UserProfileWorkspacePackage>]
 [RegisterTypeScriptType<GrantLevel>]
 // The IsPlatformAdmin of the user profile (the server rule), read by the isAdmin signal.

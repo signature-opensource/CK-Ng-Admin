@@ -1,6 +1,7 @@
 using CK.Core;
 using CK.IO.UserManagement;
 using CK.TypeScript;
+using CK.TS.Angular;
 
 namespace CK.Ng.Admin.UserManagement.UserInvitation;
 
@@ -10,7 +11,7 @@ namespace CK.Ng.Admin.UserManagement.UserInvitation;
 /// invitation-based user creation flow. It injects into the base <see cref="UserManagementTSPackage"/>
 /// components via <c>.t</c> transformers.
 /// </summary>
-[TypeScriptPackage]
+[NgPackage]
 [Requires<UserManagementTSPackage, UserProfile.UserPassword.Lost.UserProfilePasswordLostPackage>]
 
 // Q Commands

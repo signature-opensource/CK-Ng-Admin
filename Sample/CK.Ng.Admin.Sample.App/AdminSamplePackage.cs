@@ -2,10 +2,11 @@ using CK.Core;
 using CK.Ng.Cris.AspNet.Authentication;
 using CK.Ng.Cris.AspNet.Authentication.Basic;
 using CK.TypeScript;
+using CK.TS.Angular;
 
 namespace CK.Ng.Admin.Sample.App;
 
-[TypeScriptPackage]
+[NgPackage]
 [Requires<NgCrisAuthenticationBasicPackage, NgCrisAuthenticationPackage>]
 [Requires<UserManagement.UserManagementTSPackage>]
 //[Requires<UserManagement.UserBanned.UserManagementUserBannedPackage>]

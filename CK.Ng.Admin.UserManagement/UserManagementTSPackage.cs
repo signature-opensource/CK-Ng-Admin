@@ -2,10 +2,11 @@ using CK.Core;
 using CK.IO.UserManagement;
 using CK.Ng.Zorro;
 using CK.TypeScript;
+using CK.TS.Angular;
 
 namespace CK.Ng.Admin.UserManagement;
 
-[TypeScriptPackage]
+[NgPackage]
 [Requires<AdminTSPackage, UserProfile.UserPassword.Reset.UserProfilePasswordResetPackage>]
 
 // Strong password generation, shared by the creation form and the force-reset modal.

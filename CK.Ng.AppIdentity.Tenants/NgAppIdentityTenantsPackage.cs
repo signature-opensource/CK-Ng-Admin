@@ -2,6 +2,7 @@ using CK.Core;
 using CK.IO.AppIdentity.Tenants;
 using CK.Ng.Cris.AspNet.Authentication;
 using CK.TypeScript;
+using CK.TS.Angular;
 
 namespace CK.Ng.AppIdentity.Tenants;
 
@@ -11,7 +12,7 @@ namespace CK.Ng.AppIdentity.Tenants;
 /// Authentication Center); the page sends the tenant commands to them (through the hub when they are not remotes: see
 /// CK.AppIdentity.Tenants, that the application of the page references too).
 /// </summary>
-[TypeScriptPackage]
+[NgPackage]
 [Requires<NgCrisAuthenticationPackage>]
 [RegisterTypeScriptType<IGetTenantHostsQCommand>]
 [RegisterTypeScriptType<IGetTenantInstancesQCommand>]
