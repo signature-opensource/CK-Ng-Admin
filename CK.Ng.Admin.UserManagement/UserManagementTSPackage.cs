@@ -16,13 +16,13 @@ namespace CK.Ng.Admin.UserManagement;
 // sibling packages, which register their own command types.
 
 // Q Commands
-[RegisterTypeScriptType( typeof( IGetWorkspaceUserEditDataQCommand ) )]
-[RegisterTypeScriptType( typeof( IGetWorkspaceUsersQCommand ) )]
+[RegisterTypeScriptType<IGetWorkspaceUserEditDataQCommand>]
+[RegisterTypeScriptType<IGetWorkspaceUsersQCommand>]
 
 // Commands
-[RegisterTypeScriptType( typeof( ICreateWorkspaceUserCommand ) )]
-[RegisterTypeScriptType( typeof( IEditWorkspaceUserCommand ) )]
-[RegisterTypeScriptType( typeof( IForceResetUserPasswordCommand ) )]
+[RegisterTypeScriptType<ICreateWorkspaceUserCommand>]
+[RegisterTypeScriptType<IEditWorkspaceUserCommand>]
+[RegisterTypeScriptType<IForceResetUserPasswordCommand>]
 
 public class UserManagementTSPackage : TypeScriptPackage
 {

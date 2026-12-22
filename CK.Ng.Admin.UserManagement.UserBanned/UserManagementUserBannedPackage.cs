@@ -11,8 +11,8 @@ namespace CK.Ng.Admin.UserManagement.UserBanned;
 /// </summary>
 [TypeScriptPackage]
 [Requires<UserManagementTSPackage>]
-[RegisterTypeScriptType( typeof( ISetUserBannedAdminCommand ) )]
-[RegisterTypeScriptType( typeof( IDestroyUserBannedAdminCommand ) )]
+[RegisterTypeScriptType<ISetUserBannedAdminCommand>]
+[RegisterTypeScriptType<IDestroyUserBannedAdminCommand>]
 public class UserManagementUserBannedPackage : TypeScriptPackage
 {
 }

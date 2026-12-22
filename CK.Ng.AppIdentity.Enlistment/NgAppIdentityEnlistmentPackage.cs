@@ -14,13 +14,13 @@ namespace CK.Ng.AppIdentity.Enlistment;
 [TypeScriptPackage]
 [Requires<NgCrisAuthenticationPackage>]
 [PartyClientFact( "Enlistment", "app-identity/enlist" )]
-[RegisterTypeScriptType( typeof( IApprovePartyCommand ) )]
-[RegisterTypeScriptType( typeof( IGetPendingApprovalsQCommand ) )]
-[RegisterTypeScriptType( typeof( IGetPartyInstancesQCommand ) )]
-[RegisterTypeScriptType( typeof( IRemovePartyInstanceCommand ) )]
-[RegisterTypeScriptType( typeof( IOpenEnlistmentTicketCommand ) )]
-[RegisterTypeScriptType( typeof( IGetEnlistmentTicketsQCommand ) )]
-[RegisterTypeScriptType( typeof( IRevokeEnlistmentTicketCommand ) )]
+[RegisterTypeScriptType<IApprovePartyCommand>]
+[RegisterTypeScriptType<IGetPendingApprovalsQCommand>]
+[RegisterTypeScriptType<IGetPartyInstancesQCommand>]
+[RegisterTypeScriptType<IRemovePartyInstanceCommand>]
+[RegisterTypeScriptType<IOpenEnlistmentTicketCommand>]
+[RegisterTypeScriptType<IGetEnlistmentTicketsQCommand>]
+[RegisterTypeScriptType<IRevokeEnlistmentTicketCommand>]
 public class NgAppIdentityEnlistmentPackage : TypeScriptPackage
 {
 }

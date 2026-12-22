@@ -14,19 +14,19 @@ namespace CK.Ng.Admin.UserManagement.UserInvitation;
 [Requires<UserManagementTSPackage, UserProfile.UserPassword.Lost.UserProfilePasswordLostPackage>]
 
 // Q Commands
-[RegisterTypeScriptType( typeof( IGetPlatformPendingInvitationsQCommand ) )]
-[RegisterTypeScriptType( typeof( IGetWorkspacePendingInvitationsQCommand ) )]
-[RegisterTypeScriptType( typeof( IGetWorkspaceInvitationDataQCommand ) )]
+[RegisterTypeScriptType<IGetPlatformPendingInvitationsQCommand>]
+[RegisterTypeScriptType<IGetWorkspacePendingInvitationsQCommand>]
+[RegisterTypeScriptType<IGetWorkspaceInvitationDataQCommand>]
 
 // Commands
-[RegisterTypeScriptType( typeof( ICreateInvitationCommand ) )]
-[RegisterTypeScriptType( typeof( IResendInvitationsCommand ) )]
-[RegisterTypeScriptType( typeof( IDeactivateInvitationsCommand ) )]
-[RegisterTypeScriptType( typeof( IDestroyInvitationsCommand ) )]
-[RegisterTypeScriptType( typeof( IValidateInvitationTokenCommand ) )]
-[RegisterTypeScriptType( typeof( ICompleteRegistrationCommand ) )]
+[RegisterTypeScriptType<ICreateInvitationCommand>]
+[RegisterTypeScriptType<IResendInvitationsCommand>]
+[RegisterTypeScriptType<IDeactivateInvitationsCommand>]
+[RegisterTypeScriptType<IDestroyInvitationsCommand>]
+[RegisterTypeScriptType<IValidateInvitationTokenCommand>]
+[RegisterTypeScriptType<ICompleteRegistrationCommand>]
 // E-mail-aware edit extension: adds the Email property to the generated EditWorkspaceUserCommand.
-[RegisterTypeScriptType( typeof( CK.IO.UserManagement.UserInvitation.IEditWorkspaceUserCommand ) )]
+[RegisterTypeScriptType<CK.IO.UserManagement.UserInvitation.IEditWorkspaceUserCommand>]
 public class UserManagementUserInvitationPackage : TypeScriptPackage
 {
 }

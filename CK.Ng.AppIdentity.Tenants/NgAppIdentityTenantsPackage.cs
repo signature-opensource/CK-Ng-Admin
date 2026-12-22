@@ -13,11 +13,11 @@ namespace CK.Ng.AppIdentity.Tenants;
 /// </summary>
 [TypeScriptPackage]
 [Requires<NgCrisAuthenticationPackage>]
-[RegisterTypeScriptType( typeof( IGetTenantHostsQCommand ) )]
-[RegisterTypeScriptType( typeof( IGetTenantInstancesQCommand ) )]
-[RegisterTypeScriptType( typeof( ICreateTenantInstanceCommand ) )]
-[RegisterTypeScriptType( typeof( ISetTenantIndexCommand ) )]
-[RegisterTypeScriptType( typeof( IRemoveTenantInstanceCommand ) )]
+[RegisterTypeScriptType<IGetTenantHostsQCommand>]
+[RegisterTypeScriptType<IGetTenantInstancesQCommand>]
+[RegisterTypeScriptType<ICreateTenantInstanceCommand>]
+[RegisterTypeScriptType<ISetTenantIndexCommand>]
+[RegisterTypeScriptType<IRemoveTenantInstanceCommand>]
 public class NgAppIdentityTenantsPackage : TypeScriptPackage
 {
 }
