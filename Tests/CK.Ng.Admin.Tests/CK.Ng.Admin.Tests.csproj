@@ -7,19 +7,19 @@
         <IsTestProject>true</IsTestProject>
     </PropertyGroup>
     <ItemGroup>
-        <PackageReference Include="CK.DB.User.UserPassword" Version="31.0.2-0.configurator" />
-        <PackageReference Include="CK.DB.Workspace" Version="18.0.2-0.configurator" />
-        <PackageReference Include="CK.Ng.Cris.AspNet.Authentication.Basic" Version="5.0.0-0.configurator.4" />
-        <PackageReference Include="CK.DB.Tests.NUnit" Version="37.0.2-0.configurator" />
+        <PackageReference Include="CK.DB.User.UserPassword" Version="31.0.2-0.configurator.1" />
+        <PackageReference Include="CK.DB.Workspace" Version="18.0.2-0.configurator.1" />
+        <PackageReference Include="CK.Ng.Cris.AspNet.Authentication.Basic" Version="5.0.0-0.configurator.5" />
+        <PackageReference Include="CK.DB.Tests.NUnit" Version="37.0.2-0.configurator.1" />
         <PackageReference Include="CK.SqlServer.Dapper" Version="18.0.2-0.configurator" />
 
         <PackageReference Include="CK.SqlServer.Transaction" Version="15.0.2-0.configurator" />
         <!-- The IUpdateUserCommand handler. -->
-        <PackageReference Include="CK.UserProfile" Version="4.0.2-0.configurator" />
-        <PackageReference Include="CK.Testing.Engine.AppIdentity.AuthCenter" Version="4.0.2-0.configurator" />
+        <PackageReference Include="CK.UserProfile" Version="4.0.2-0.configurator.1" />
+        <PackageReference Include="CK.Testing.Engine.AppIdentity.AuthCenter" Version="4.0.2-0.configurator.1" />
         <PackageReference Include="CK.Testing.Nunit" Version="18.0.1" />
-        <PackageReference Include="CK.TypeScript.Cris.AspNet.Engine" Version="5.0.0-0.configurator.4" />
-        <PackageReference Include="CK.Testing.Engine.SqlServer" Version="37.0.2-0.configurator" />
+        <PackageReference Include="CK.TypeScript.Cris.AspNet.Engine" Version="5.0.0-0.configurator.5" />
+        <PackageReference Include="CK.Testing.Engine.SqlServer" Version="37.0.2-0.configurator.1" />
         <PackageReference Include="CK.Testing.Engine.TypeScript" Version="4.0.2-0.configurator" />
         <PackageReference Include="CK.Globalization.Engine" Version="4.0.2-0.configurator" />
         <PackageReference Include="CK.TS.Angular.Engine" Version="4.0.2-0.configurator" />
