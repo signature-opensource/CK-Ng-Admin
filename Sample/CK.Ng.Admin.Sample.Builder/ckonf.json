@@ -65,8 +65,7 @@
                                      "*, CK.IO.User.PreferredCulture", "*, CK.IO.User.UserBanned", "*, CK.IO.User.UserPassword",
                                      "*, CK.IO.UserManagement", "*, CK.IO.UserManagement.UserInvitation",
                                      "*, CK.IO.UserProfile.UserPassword.Lost", "*, CK.IO.UserProfile.Workspace",
-                                     "CK.Core.GrantLevel, CK.Core" ],
-                          "ExcludedTypes": [ "CK.IO.Authentication.IRemoteLoginCallbackCommand, CK.IO.Authentication" ]
+                                     "CK.Core.GrantLevel, CK.Core" ]
                       }
                   }
               }
