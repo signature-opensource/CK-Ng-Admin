@@ -8,12 +8,12 @@
     <IsPackable>False</IsPackable>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="CK.AppIdentity" Version="4.0.2-0.configurator" />
+    <PackageReference Include="CK.AppIdentity" Version="4.0.2-0.configurator.1" />
     <PackageReference Include="CK.Cris.AspNet" Version="5.0.0-0.configurator.5" />
     <!-- The host is a party whose web server is its "HttpEndpoint" feature (see appsettings.json of the host). -->
-    <PackageReference Include="CK.AppIdentity.HttpEndpoint" Version="25.0.2-0.configurator" />
+    <PackageReference Include="CK.AppIdentity.HttpEndpoint" Version="25.0.2-0.configurator.1" />
     <!-- Serves the client application (Clients/App of the host): its dev server in Development, its dist otherwise. -->
-    <PackageReference Include="CK.TS.AspNet.Clients" Version="4.0.2-0.configurator" />
+    <PackageReference Include="CK.TS.AspNet.Clients" Version="4.0.2-0.configurator.1" />
     <!-- This application is its own AuthCenter (with its HTTP front). -->
     <PackageReference Include="CK.AppIdentity.AuthCenter.Local" Version="4.0.2-0.configurator.1" />
     <!-- The "Password" option: the "Basic" scheme family (its provider is CK.DB.User.UserPassword). -->
@@ -44,8 +44,8 @@
     <PackageReference Include="CK.Ng.UserProfile.Workspace" Version="4.0.2-0.configurator.1" />
 
 
-      <PackageReference Include="CK.SqlServer.Dapper" Version="18.0.2-0.configurator" />
-    <PackageReference Include="CK.SqlServer.Transaction" Version="15.0.2-0.configurator" />
+      <PackageReference Include="CK.SqlServer.Dapper" Version="18.0.2-0.configurator.1" />
+    <PackageReference Include="CK.SqlServer.Transaction" Version="15.0.2-0.configurator.1" />
 
     <PackageReference Include="CK.UserManagement" Version="4.0.2-0.configurator.1" />
     <PackageReference Include="CK.UserManagement.UserBanned" Version="4.0.2-0.configurator.1" />
